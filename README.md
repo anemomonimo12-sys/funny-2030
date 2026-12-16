@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/anemomonimo12-sys/funny-2030/rank.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 [![reward](https://make.fun/badge/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1/anemomonimo12-sys/funny-2030/reward.svg)](https://make.fun/bounty/u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-the-funniest-2030-prediction-in-one-line-52acb5b1)
 
-One-line funny 2030 prediction in 117 characters: a toaster subscription for dark mode whose free trial browns only one side.
+One-line funny 2030 prediction in 146 characters: a toaster subscription for dark mode whose free trial browns only one side, the other side premium.
 
 ## Run it
 
